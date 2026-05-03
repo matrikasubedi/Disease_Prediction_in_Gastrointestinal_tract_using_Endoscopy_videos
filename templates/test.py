@@ -18,6 +18,6 @@ def check(path):
     x = x.astype('float32')/255
     pred = np.argmax(model.predict(x))
    
-    print("It's a {}.".format(class_labels[pred])) 
+    print("Its a {}.".format(class_labels[pred])) 
   
 check('/Users/matrikasubedi/Documents/Deep_Learning/Demo/static/images/Ulcerative Colitis.jpg')
